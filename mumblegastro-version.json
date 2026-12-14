@@ -1,4 +1,6 @@
 {
-  "version": "0.1.6",
-  "datum": "2026-12-12"
+    "version": "0.1.7",
+    "datum": "2026-12-14",
+    "sha256": "c5c746092b519755d7c3dcfd0593926da30938831bfa3c0bb8b8a568d785d9b4",
+    "sig": "Y/b1KR53XWKhpQvOZWc/hPXy+ofJRV7HOG6LDzQmb9peuEIUuN/oui9htNwywSNoikIvJcihBcm6Q9UZFdHPCw=="
 }
