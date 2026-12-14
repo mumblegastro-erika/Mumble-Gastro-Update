@@ -1,5 +1,5 @@
 <?php
-// Signiert mumble-imbiss-theme.zip für das automatische Update. Aufruf: php signieren.php <version> [schluesseldatei]
+// Signiert mumble-imbiss-theme.zip für das automatische Update. Aufruf: php signieren-imbiss.php <version> [schluesseldatei]
 // Der geheime Schlüssel liegt NICHT im Speicher (Standard: /home/claude/.erika-signatur/mumblegastro-update.key).
 if ( PHP_SAPI !== 'cli' ) { exit( 1 ); }
 $ver = $argv[1] ?? '';
